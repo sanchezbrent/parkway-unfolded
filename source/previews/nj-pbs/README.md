@@ -6,9 +6,9 @@ Design preview and requests `noindex,nofollow` on both documents. This is an
 indexing request, not access control. Headline, credits and final address are
 provisional.
 
-The About panel includes draft credits from `credits.js`, with Brent Sanchez
-and NJ PBS plus clearly marked placeholders for editing, additional research
-and special thanks. These appear only in the presentation preview. Confirm
+The About panel includes draft credits from `credits.js`, with a Created by
+credit for Brent Sanchez, a Special thanks placeholder and a compact maps/data
+source note. These appear only in the presentation preview. Confirm
 names and roles with the owner before moving credits into the main application.
 
 Run `python3 source/build.py` at the repository root. The build writes

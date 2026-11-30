@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-30 — Simpler credits layout
+
+- Follow the supplied reference with a green Credits heading, project subtitle, Created by row, Special thanks block and compact maps/data acknowledgment.
+- Keep the revised credits in the NJ PBS preview while names are being confirmed.
+
 ## 2026-11-30 — Draft credits in the NJ PBS preview
 
 - Add a Credits section to the preview's About panel, with a shortcut from its opening paragraph.
