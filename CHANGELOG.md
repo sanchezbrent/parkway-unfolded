@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-30 — Subtle credits in About
+
+- Use a compact creator credit, Special thanks placeholder and maps/data note at the end of About, with no separate title or navigation link.
+- Keep the revised credits in the NJ PBS preview while names are being confirmed.
+
 ## 2026-11-30 — Draft credits in the NJ PBS preview
 
 - Add a Credits section to the preview's About panel, with a shortcut from its opening paragraph.
