@@ -1,8 +1,8 @@
 # Changelog
 
-## 2026-11-30 — Simpler credits layout
+## 2026-11-30 — Subtle credits in About
 
-- Follow the supplied reference with a green Credits heading, project subtitle, Created by row, Special thanks block and compact maps/data acknowledgment.
+- Use a compact creator credit, Special thanks placeholder and maps/data note at the end of About, with no separate title or navigation link.
 - Keep the revised credits in the NJ PBS preview while names are being confirmed.
 
 ## 2026-11-30 — Draft credits in the NJ PBS preview
