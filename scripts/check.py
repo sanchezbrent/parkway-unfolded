@@ -62,6 +62,7 @@ class PreviewAssets(HTMLParser):
                 assert (self.page.parent/value).is_file(),f'Missing preview asset: {value}'
 for page in [preview/'index.html',preview/'interactive.html']:
     parser=PreviewAssets(page);parser.feed(page.read_text());assert parser.noindex
-subprocess.run(['node','--check',str(preview/'preview.js')],check=True)
+for script in ['preview.js','credits.js']:
+    subprocess.run(['node','--check',str(preview/script)],check=True)
 print('Passed: reproducible build, 5 preserved datasets, 359 drawings, 12,877 vertices, 15 categories, 359 decoded transparent PNGs, media and JavaScript.')
 print('Passed: separate article preview assets, indexing metadata, JavaScript and unchanged embedded datasets.')

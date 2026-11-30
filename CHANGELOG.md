@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30 — Draft credits in the NJ PBS preview
+
+- Add a Credits section to the preview's About panel, with a shortcut from its opening paragraph.
+- Show a proposed creator credit and marked placeholders for editing, additional research and special thanks.
+- Keep the standalone site unchanged while names and roles are confirmed.
+
 ## 2026-11-30 — NJ PBS article preview
 
 - Add a separate, clearly labeled article mockup at `previews/nj-pbs/` with an introduction, real ramp shapes and the working interactive.
