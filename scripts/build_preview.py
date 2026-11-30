@@ -9,12 +9,13 @@ DEST=ROOT/'previews/nj-pbs'
 
 def build_preview():
     DEST.mkdir(parents=True,exist_ok=True)
-    for name in ['preview.css','preview.js','njpbs-horizontal-white.svg']:
+    for name in ['preview.css','preview.js','credits.js','njpbs-horizontal-white.svg']:
         shutil.copy2(SOURCE/name,DEST/name)
     (DEST/'index.html').write_text((SOURCE/'article.html').read_text())
     app=(ROOT/'index.html').read_text()
     css=(SOURCE/'embed.css').read_text()
     app=app.replace('</head>','<meta name="robots" content="noindex,nofollow"><style id="publication-preview-styles">'+css+'</style></head>')
+    app=app.replace('</body>','<script src="credits.js"></script></body>')
     # Preserve relative supporting downloads in this deeper, separate directory.
     for attribute in ['href','src']:
         for directory in ['assets','media']:
