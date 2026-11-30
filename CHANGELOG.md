@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30 — NJ PBS article preview
+
+- Add a separate, clearly labeled article mockup at `previews/nj-pbs/` with an introduction, real ramp shapes and the working interactive.
+- Let readers expand the same interactive to full screen and return without losing their selected exit or ramp.
+- Keep the standalone homepage unchanged and exclude the preview from search indexing.
+
 ## 2026-11-28 — Save a ramp portrait
 
 - Add Save image to selected-ramp details and adopted ramps, with a preview before downloading.

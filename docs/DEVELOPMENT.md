@@ -10,6 +10,8 @@
 | `source/*_styles.css` | Interface styles |
 | `data/` | Five canonical JSON blocks and tabular/GIS exports |
 | `assets/branding/` | Stylized P/U wordmark |
+| `source/previews/nj-pbs/` | Separate NJ PBS article mockup source and provenance |
+| `previews/nj-pbs/` | Generated, untracked article preview staged for Pages |
 | `media/` | Isolated shapes, vertical videos and social planning/assets |
 | `extras/true-visuals/` | Source, exported drawings, landscape videos and player |
 | `verification/` | Current release baseline and clearly historical checks |
@@ -64,4 +66,4 @@ movie renderer describes the original landscape capture.
 
 ## Ongoing maintenance
 
-See [MAINTENANCE.md](MAINTENANCE.md) and [SECURITY.md](../SECURITY.md). Pages stages only the reader-facing app, branding and media; source data and research tools remain available in the repository.
+See [MAINTENANCE.md](MAINTENANCE.md) and [SECURITY.md](../SECURITY.md). Pages stages the reader-facing app, branding, media and separate presentation previews; source data and research tools remain available in the repository.

@@ -9,6 +9,6 @@ if DEST.exists():
 DEST.mkdir()
 shutil.copy2(ROOT/'index.html',DEST/'index.html')
 (DEST/'.nojekyll').touch()
-for name in ['assets','media']:
+for name in ['assets','media','previews']:
     shutil.copytree(ROOT/name,DEST/name,dirs_exist_ok=True)
 print('Staged _site/')

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check reproducibility, retained data, media completeness and safe repository sizes."""
 from pathlib import Path
+from html.parser import HTMLParser
 import csv,hashlib,json,re,subprocess,sys,tempfile
 from png_checks import inspect_shape_png
 
@@ -47,4 +48,20 @@ assert not re.search(r'<link\b[^>]*rel=["\']stylesheet',html,re.I)
 js='\n'.join(m[2] for m in re.finditer(r'<script([^>]*)>(.*?)</script>',html,re.S) if 'application/json' not in m[1])
 with tempfile.TemporaryDirectory() as d:
     p=Path(d)/'application.js';p.write_text(js);subprocess.run(['node','--check',str(p)],check=True)
+preview=ROOT/'previews/nj-pbs'
+embedded=(preview/'interactive.html').read_text()
+assert {m[1]:m[2] for m in re.finditer(pattern,embedded,re.S)}==blocks,'Preview changed canonical data'
+class PreviewAssets(HTMLParser):
+    def __init__(self,page):super().__init__();self.page=page;self.noindex=False
+    def handle_starttag(self,tag,attrs):
+        attrs=dict(attrs)
+        if tag=='meta' and attrs.get('name')=='robots':self.noindex='noindex' in attrs.get('content','').split(',')
+        for key in ('src','href'):
+            value=attrs.get(key,'').split('#')[0]
+            if value and ':' not in value and not value.startswith('/'):
+                assert (self.page.parent/value).is_file(),f'Missing preview asset: {value}'
+for page in [preview/'index.html',preview/'interactive.html']:
+    parser=PreviewAssets(page);parser.feed(page.read_text());assert parser.noindex
+subprocess.run(['node','--check',str(preview/'preview.js')],check=True)
 print('Passed: reproducible build, 5 preserved datasets, 359 drawings, 12,877 vertices, 15 categories, 359 decoded transparent PNGs, media and JavaScript.')
+print('Passed: separate article preview assets, indexing metadata, JavaScript and unchanged embedded datasets.')
