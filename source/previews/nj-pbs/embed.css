@@ -1,0 +1,13 @@
+/* Preview copy only: the article supplies the introduction around the interactive. */
+body.simple-mode .site-header{min-height:76px;padding-block:14px}
+body.simple-mode .site-header h1{font-size:30px}
+body.simple-mode .site-header .brand-subtitle{display:none}
+body.simple-mode[data-simple-view=overview] .simple-landing-copy>h2,
+body.simple-mode[data-simple-view=overview] .simple-landing-copy>p{display:none}
+.simple-landing-search{margin-top:0}
+.simple-landing-hero{padding-block:20px;gap:32px}
+.simple-demo-canvas svg{height:220px}
+.site-footer nav>a{display:none}
+#simpleAbout a[href="https://github.com/sanchezbrent/parkway-unfolded"]{display:none}
+#simpleAbout .simple-dialog-body>p:has(>a[href="https://github.com/sanchezbrent/parkway-unfolded"]){display:none}
+@media(max-width:680px){body.simple-mode .site-header{padding:14px 0 12px}.simple-landing-hero{padding-block:14px}.simple-demo-canvas svg{height:auto}.simple-demo{margin-top:14px}}

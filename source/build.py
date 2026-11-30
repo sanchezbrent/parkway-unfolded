@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rebuild the offline application from source modules and immutable JSON blocks."""
 from pathlib import Path
-import re
+import re,subprocess,sys
 
 ROOT=Path(__file__).resolve().parent.parent
 DATA={'traffic-data':'traffic-data.json','study-data':'study-data.json','county-data':'county-data.json','toll-data':'GSP_Tolls_2026.json','superlatives-data':'GSP_Superlatives_Data.json'}
@@ -14,5 +14,6 @@ def build():
     if re.search(r'@@[\w-]+@@',html):raise ValueError('Unresolved template placeholder')
     (ROOT/'index.html').write_text(html,encoding='utf-8')
     print('Built index.html')
+    subprocess.run([sys.executable,str(ROOT/'scripts/build_preview.py')],check=True)
 
 if __name__=='__main__':build()
