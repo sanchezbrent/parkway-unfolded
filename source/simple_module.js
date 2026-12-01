@@ -22,7 +22,7 @@ $('top').prepend(landing);
 const tools=document.createElement('section');tools.id='simpleTools';tools.className='wrap';tools.setAttribute('aria-label','Browse and map options');
 for(const selector of ['.shared-range','.integrated-layers','.layer-legends'])tools.append(document.querySelector(selector));
 landing.after(tools);
-const collectionCopy=$('atlas').querySelector('.atlas-copy p');collectionCopy.textContent='The roads, pulled apart. Choose a shape to view its details, or see the ramps on the map.';
+const collectionCopy=$('atlas').querySelector('.atlas-copy p');collectionCopy.textContent='Explore the roads separately. Choose a shape to view its details, or see the ramps on the map.';
 function setSimpleNavigation(view){
  document.body.dataset.simpleView=view;
  if(view!=='overview')finishLandingDemo();else maybeStartLandingDemo();
@@ -112,7 +112,7 @@ const parkwayOddities=[
  {copy:'The Bibbery at Forked River was a children’s diner. Adults could come in only when accompanied by a child.',source:'https://gsphistory.njta.gov/#clients',section:'Driving: Amenities'},
  {copy:'In 1964, 23 children born along the Parkway belonged to its Stork Club. The Highway Authority held birthday parties for the children.',source:'https://gsphistory.njta.gov/#price',section:'Effects: What makes the Parkway special?'},
  {copy:'Early Parkway rumble strips were called “singing shoulders”: textured concrete that made a noise when tires strayed beyond the travel lane.',source:'https://gsphistory.njta.gov/#portfolio',section:'Designing: Singing Shoulders'},
- {copy:'Early Parkway entrance signs were trapezoidal, designed to make the road stand out from other highways.',source:'https://gsphistory.njta.gov/#portfolio',section:'Designing: Signage'}
+ {copy:'Early Parkway entrance signs used a trapezoid shape to make the road stand out from other highways.',source:'https://gsphistory.njta.gov/#portfolio',section:'Designing: Signage'}
 ];
 let oddityIndex=Math.floor(Math.random()*parkwayOddities.length);
 const oddity=document.createElement('aside');oddity.id='simpleOddity';oddity.className='simple-oddity';oddity.setAttribute('aria-labelledby','simpleOddityTitle');
@@ -279,7 +279,7 @@ function animateUnfold(target){
  function tick(now){
   const t=duration?Math.min(1,(now-start)/duration):1,eased=t*t*(3-2*t);
   progress=mix(from,to,eased);paintScene(progress);
-  if(t<1)animation=requestAnimationFrame(tick);else{animation=null;progress=to;paintScene(progress);paintSceneCopy();syncHash();$('simpleAnnouncement').textContent=target?`${scene.rs.length} real ramp shapes, unfolded. Choose one to take a closer look.`:'The ramps are back in their real locations.';}
+  if(t<1)animation=requestAnimationFrame(tick);else{animation=null;progress=to;paintScene(progress);paintSceneCopy();syncHash();$('simpleAnnouncement').textContent=target?`${scene.rs.length} real ramp shapes have unfolded. Choose one to take a closer look.`:'The ramps are back in their real locations.';}
  }
  if(duration)animation=requestAnimationFrame(tick);else tick(start);
 }
