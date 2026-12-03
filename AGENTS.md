@@ -1,3 +1,10 @@
+# Repository migration
+
+New application work belongs in https://github.com/sanchezbrent/unfolded.
+This repository preserves history and old public links. Keep `redirect.html`
+and Pages staging intact. The original instructions below describe the
+retained application snapshot.
+
 # Project instructions
 
 Parkway Unfolded is for everyday New Jersey drivers. Preserve its approved

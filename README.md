@@ -1,3 +1,9 @@
+> **This project is now maintained in [sanchezbrent/unfolded](https://github.com/sanchezbrent/unfolded).**
+> Open [Parkway Unfolded](https://sanchezbrent.github.io/unfolded/parkway/).
+> This repository retains its history and supporting assets. The former page
+> address forwards saved exit links to the new reader. File new issues in the
+> [combined project](https://github.com/sanchezbrent/unfolded/issues).
+
 # Parkway Unfolded
 
 **[Open Parkway Unfolded](https://sanchezbrent.github.io/parkway-unfolded/)** — the latest public version.
