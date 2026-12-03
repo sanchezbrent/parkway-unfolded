@@ -12,3 +12,6 @@ shutil.copy2(ROOT/'index.html',DEST/'index.html')
 for name in ['assets','media','previews']:
     shutil.copytree(ROOT/name,DEST/name,dirs_exist_ok=True)
 print('Staged _site/')
+
+# Keep old bookmarks usable after the two readers move to one project.
+shutil.copy2(ROOT/'redirect.html', DEST/'index.html')
