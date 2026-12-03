@@ -1,0 +1,19 @@
+/* The sister roads share one visible, keyboard-accessible navigation. */
+.road-switcher{display:flex;align-items:center;gap:16px;padding-top:12px;min-height:60px}
+.road-switcher-label{font-size:14px;color:var(--muted)}
+.road-switcher-links{display:flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:99px;background:var(--paper-2)}
+.road-switcher a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 18px;border-radius:99px;text-decoration:none;font-size:14px;font-weight:600;line-height:1.3}
+.road-switcher a:hover{background:var(--white)}
+.road-switcher a[aria-current=page]{background:var(--adopt-plum);color:var(--paper)}
+@media(max-width:680px){.road-switcher{gap:12px;padding-top:10px}.road-switcher a{padding-inline:15px}.road-switcher+.site-header{padding-top:14px}}
+
+/* Keep narrow-phone controls legible and secondary links easy to tap. */
+@media(max-width:680px){
+ .simple-mode .site-footer nav a,.simple-oddity a{display:inline-flex;align-items:center;min-height:44px}
+ .adoption-dialog-header .icon-button{width:44px;height:44px;min-width:44px;min-height:44px}
+}
+@media(max-width:360px){
+ .adoption-pet-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .adoption-pet-controls button:first-child{grid-column:1/-1}
+ body.simple-mode .adoption-pet-controls button{padding-inline:8px}
+}
